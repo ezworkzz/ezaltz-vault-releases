@@ -16,7 +16,7 @@
 
 ---
 
-**EZALTZ Vault** is a lightweight native desktop client for administrators to manage EZALTZ Mobile Guard accounts, authenticate with Steam locally, and review or approve pending confirmations in one place.
+**EZALTZ Vault** is a lightweight native desktop client for EZALTZ users to manage Mobile Guard accounts, authenticate with Steam locally, and review or approve pending confirmations in one place.
 
 > This public repository hosts compiled desktop installers, portable ("pocket") archives, checksums, and release notes only. The source repository is private.
 
@@ -49,7 +49,7 @@ Every release includes both standard **installers** and **portable ("pocket")** 
 ## Getting Started
 
 1. **Download & launch** the installer or portable build for your OS and architecture from the [Latest Release](https://github.com/ezworkzz/ezaltz-vault-releases/releases/latest).
-2. **Sign in** with your EZALTZ admin API key (optionally check **Remember this device** on a private machine).
+2. **Sign in** with your EZALTZ API key (optionally check **Remember this device** on a private machine).
 3. **Pair your session** by clicking **Authorize Vault in browser**, entering the one-time pairing code in your signed-in EZALTZ browser, and clicking **Continue**.
 
 ## Keyboard Shortcuts
