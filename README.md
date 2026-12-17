@@ -2,7 +2,7 @@
 
 Official desktop binary releases and checksums for **EZALTZ Vault** (the source repository is private).
 
-➡️ **[Download the Latest Release](https://github.com/code-planet-eu/ezaltz-vault-releases/releases/latest)**
+➡️ **[Download the Latest Release](https://github.com/ezworkzz/ezaltz-vault-releases/releases/latest)**
 
 ## Available Downloads
 
